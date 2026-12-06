@@ -6,13 +6,16 @@
 
   <div class="author__content">
     <h3 class="author__name">{{ author.name }}</h3>
-    <p class="author__bio">{{ author.bio }}</p>
+    <p class="author__bio">{{ author.bio }}<br>{{ author.affiliation }}</p>
   </div>
 
   <div class="author__urls-wrapper">
     <button class="btn btn--inverse" aria-expanded="false">Follow</button>
     <ul class="author__urls social-icons">
       <li class="author__desktop"><i class="fa-solid fa-location-dot icon-pad-right" aria-hidden="true"></i>{{ author.location }}</li>
+      <li><a href="https://klaeui-lab.physics.uni-mainz.de/"><i class="fa-solid fa-flask icon-pad-right" aria-hidden="true"></i>Kläui Lab</a></li>
+      <li><a href="https://www.uni-mainz.de/"><i class="fa-solid fa-building-columns icon-pad-right" aria-hidden="true"></i>JGU Mainz</a></li>
+      <li><a href="https://www.mpgc-mainz.de/"><i class="fa-solid fa-graduation-cap icon-pad-right" aria-hidden="true"></i>MPGC</a></li>
       <li><i class="fa-solid fa-envelope icon-pad-right" aria-hidden="true"></i>{{ author.email_text }}</li>
       <li><a href="{{ author.researchgate }}"><i class="fa-brands fa-researchgate icon-pad-right" aria-hidden="true"></i>ResearchGate</a></li>
       <li><a href="https://github.com/{{ author.github }}"><i class="fa-brands fa-github icon-pad-right" aria-hidden="true"></i>GitHub</a></li>

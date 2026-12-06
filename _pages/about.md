@@ -11,7 +11,7 @@ redirect_from:
 
 Welcome! My name is **Michiki Taniwaki**. -> [Japanese version here](/about-ja/)
 
-I was born and raised in Osaka, Japan. I earned my Bachelor's and Master's degrees in Materials Science and Technology at Tokyo University of Science. My primary research focus lies at the intersection of multiple disciplines in physics, including machine learning (ML), topology, and condensed matter theory. You can find more details in the [Publications](/publications/) section.
+I was born and raised in Osaka, Japan. I earned my Bachelor's and Master's degrees in Materials Science and Technology at Tokyo University of Science. I am a PhD student in the [Kläui Lab](https://klaeui-lab.physics.uni-mainz.de/) at [Johannes Gutenberg University Mainz](https://www.uni-mainz.de/), affiliated with the [Max Planck Graduate Center mit der Johannes Gutenberg-Universität Mainz (MPGC)](https://www.mpgc-mainz.de/). My primary research focus lies at the intersection of multiple disciplines in physics, including machine learning (ML), topology, and condensed matter theory. You can find more details in the [Publications](/publications/) section.
 
 Outside of research, I enjoy watching football, competitive programming, and learning languages. I played football for 12 years starting at the age of 9, and my favorite teams are Manchester United and Cerezo Osaka. I'm also passionate about programming, primarily in Python and C++, which I actively use in my research. I like sustainable activities—such as walking, working out, and learning new things. One of my greatest joys is studying science and technology, especially because so much valuable knowledge is freely accessible. ^_^
 
