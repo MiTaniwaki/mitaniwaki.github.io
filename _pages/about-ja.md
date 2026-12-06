@@ -8,7 +8,7 @@ redirect_from:
 
 ようこそ！**谷脇　三千輝**と申します。-> [English version can be found here](/about/)
 
-大阪で生まれ育ち、東京理科大学で材料科学・材料工学の学士号および修士号を取得しました。現在は、機械学習（ML）、トポロジー、物性理論などの力を借りて、物理現象を理解する研究をしています。詳しくは [Publications](/publications/) ページをご覧ください。
+大阪で生まれ育ち、東京理科大学で材料科学・材料工学の学士号および修士号を取得しました。現在は[ヨハネス・グーテンベルク大学マインツ](https://www.uni-mainz.de/)の[Kläui Lab](https://klaeui-lab.physics.uni-mainz.de/)に所属する博士課程学生であり、[Max Planck Graduate Center mit der Johannes Gutenberg-Universität Mainz（MPGC）](https://www.mpgc-mainz.de/)にも所属しています。機械学習（ML）、トポロジー、物性理論などの力を借りて、物理現象を理解する研究をしています。詳しくは [Publications](/publications/) ページをご覧ください。
 
 研究以外では、サッカー観戦、競技プログラミング、語学学習などをすることが多いです。9歳から12年間サッカーに取り組みまして、現在はマンチェスター・ユナイテッドとセレッソ大阪、[東京理科大学Ⅰ部体育局サッカー部](https://tus-footballclub.jimdofree.com/)を応援しています。プログラミング（主に Python や C++）も好きで、研究でも日常的に活用しています。散歩や筋トレのような、持続可能なものに惹かれます。特に勉強は、多くの場合でお金がかからない点も好きな理由です。
 

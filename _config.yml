@@ -12,8 +12,9 @@ theme: null
 author:
   avatar: "profile.jpg"
   name: "Michiki Taniwaki"
-  bio: "PhD Student"
-  location: "Germany"
+  bio: "PhD Student, Kläui Lab"
+  affiliation: "JGU Mainz & MPGC"
+  location: "Mainz, Germany"
   email_text: "8219075'ｱｯﾄ'ed.tus.ac.jp"
   researchgate: "https://www.researchgate.net/profile/Michiki-Taniwaki"
   github: "MiTaniwaki"

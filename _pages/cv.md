@@ -9,7 +9,9 @@ redirect_from:
 
 Education
 ======
-* Ph.D Candidate
+* PhD student, [Kläui Lab](https://klaeui-lab.physics.uni-mainz.de/), Institute of Physics, [Johannes Gutenberg University Mainz](https://www.uni-mainz.de/), Germany
+
+  Affiliated with the [Max Planck Graduate Center mit der Johannes Gutenberg-Universität Mainz (MPGC)](https://www.mpgc-mainz.de/)
 
 * Master of Science in Materials Science and Technology, Tokyo University of Science, Tokyo, Japan, 2023-2025
 
@@ -22,7 +24,7 @@ Research experience
 
   Topological Data Analysis for Configurational Properties in Skyrmion Lattice Systems: Persistent Homology
 
-* Professor Mathias Kläui’s Research Group at the JGU Institute of Physics, 03/2024–11/2024
+* Research stay, Professor Mathias Kläui’s Research Group at the JGU Institute of Physics, 03/2024–11/2024
 
   Topological Data Analysis for Skyrmion lattice
 
